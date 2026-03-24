@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="az">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>Basic Card(1)</title>
+  
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #457F87;
+      font-family: Arial, sans-serif;
+    }
+    
+    /* Card container */
+    .image {
+      width: 290px;
+      height: 400px;
+      perspective: 2000px;
+      position: relative;
+    }
+    
+    /* Card image */
+    .image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transform: rotateX(75deg) rotateZ(-60deg) translate3d(-120px, 0px, 70px);
+      box-shadow: -90px 55px 20px rgba(0, 0, 0, 0.4);
+      transition: 0.4s;
+    }
+    
+    /* Hover effect */
+    .image:hover img {
+      transform: rotateX(0deg) rotateZ(0deg) translate3d(0, 0, 0);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    }
+    
+    /* Text over card */
+    .text {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color:#EDF2F4;
+      padding: 20px;
+      text-shadow: 0 2px 6px rgba(0, 0, 0, 0.7);
+      
+      opacity:0;
+transform: translateY(20px);
+transition:0.4s;
+
+transform: rotateX(75deg) rotateZ(-60deg) translate3d(-120px, 0px, 70px);
+    }
+    .image:hover .text {
+  opacity: 1;
+  transform: translateY(0);
+  
+  transform: rotateX(0deg) rotateZ(0deg) translate3d(0, 0, 0); 
+}
+    
+    /* Text sizes */
+    .title {
+      font-size: 30px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+    
+    .name {
+      font-size: 24px;
+      margin-bottom: 10px;
+    }
+    
+    .date,
+    .location {
+      font-size: 15px;
+    }
+    
+    .message {
+      font-size: 13px;
+      margin-top: 15px;
+    }
+  </style>
+</head>
+
+<body>
+  
+  <div class="image">
+    
+    <img src="lmn.png" alt="Birthday Card">
+    
+    <div class="text">
+      <h1 class="title">Title</h1>
+      <h2 class="name">Name</h2>
+      <p class="date">Date</p>
+      <p class="location">Location</p>
+      <p class="message"> Message (max 120 -150)</p>
+    </div>
+    
+  </div>
+  
+</body>
+
+</html>
