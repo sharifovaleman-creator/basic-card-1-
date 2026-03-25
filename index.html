@@ -21,6 +21,7 @@
       align-items: center;
       background: #457F87;
       font-family: Arial, sans-serif;
+      padding: 1rem; /*nurlan elave*/
     }
     
     /* Card container */
@@ -39,6 +40,7 @@
       transform: rotateX(75deg) rotateZ(-60deg) translate3d(-120px, 0px, 70px);
       box-shadow: -90px 55px 20px rgba(0, 0, 0, 0.4);
       transition: 0.4s;
+      border-radius: 12px; /*nurlan elave*/
     }
     
     /* Hover effect */
@@ -60,15 +62,17 @@
       align-items: center;
       text-align: center;
       color:#EDF2F4;
-      padding: 20px;
+      padding: 15px;
       text-shadow: 0 2px 6px rgba(0, 0, 0, 0.7);
-      
       opacity:0;
-transform: translateY(20px);
-transition:0.4s;
-
-transform: rotateX(75deg) rotateZ(-60deg) translate3d(-120px, 0px, 70px);
-    }
+      transform: translateY(20px);
+      transition:0.4s;
+      transform: rotateX(75deg) rotateZ(-60deg) translate3d(-120px, 0px, 70px);
+       /*nurlan elave*/
+       background: rgba(0, 0, 0, 0.2);
+       backdrop-filter: blur(1px);
+       border-radius: 12px;
+       }
     .image:hover .text {
   opacity: 1;
   transform: translateY(0);
@@ -96,7 +100,20 @@ transform: rotateX(75deg) rotateZ(-60deg) translate3d(-120px, 0px, 70px);
     .message {
       font-size: 13px;
       margin-top: 15px;
+      font-style: italic ;
     }
+    @media (max-width: 480px) {
+    .image {
+        width: 260px;
+        height: 360px;
+    }
+    .title {
+        font-size: 20px;
+    }
+    .name {
+        font-size: 18px;
+    }
+}
   </style>
 </head>
 
@@ -118,4 +135,4 @@ transform: rotateX(75deg) rotateZ(-60deg) translate3d(-120px, 0px, 70px);
   
 </body>
 
-</html>
+</html> 
